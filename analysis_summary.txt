@@ -1,0 +1,5 @@
+Asset Analysis Summary:
+
+Asset-1: Avg Temp = 69.62 C, Avg Vibration = 1.13 m/s2
+Asset-2: Avg Temp = 57.56 C, Avg Vibration = 4.62 m/s2
+Asset-4: Avg Temp = 22.14 C, Avg Vibration = 2.78 m/s2
